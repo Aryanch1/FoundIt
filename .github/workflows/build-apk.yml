@@ -62,7 +62,7 @@ jobs:
           body: |
             Installable Android APK for FoundIt v${{ steps.appver.outputs.version }}.
 
-            Every gathering, handled. FoundIt is an event and gathering planner: a phased task timeline, a budget fitted menu, a grouped shopping list, guest RSVPs and a live budget tracker.
+            Lost it? Found it? FoundIt is a community lost and found board: report lost or found items, get smart matches scored by category, colour, place and date, and share clear AI written posts with safe public meetup guidance.
 
             Note: this build is signed with a debug key (same as a local preview build), so Android may ask you to allow installing from your browser/files the first time.
           files: FoundIt.apk
